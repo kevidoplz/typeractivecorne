@@ -40,8 +40,8 @@
             bindings = <
 &kp TAB  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &kp N6  &kp N7    &kp N8    &kp N9     &kp N0     &trans
 &trans   &trans  &trans  &trans  &trans  &trans    &trans  &kp LBKT  &kp RBKT  &kp MINUS  &kp EQUAL  &trans
-&trans   &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans    &trans     &trans     &trans
-                         &trans  &trans  &trans    &trans  &trans    &trans
+&trans   &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans    &trans     &trans     &kp LEFT_META
+                         &trans  &mo 3   &trans    &trans  &trans    &trans
             >;
         };
 
@@ -51,6 +51,15 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans   &kp F12
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans   &trans
                         &trans  &trans  &trans    &trans  &trans  &trans
+            >;
+        };
+
+        layer_3 {
+            bindings = <
+&trans  &trans    &kp UP_ARROW  &trans     &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp LEFT  &kp DOWN      &kp RIGHT  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans    &trans        &trans     &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                                &trans     &trans  &trans    &trans  &trans  &trans
             >;
         };
     };

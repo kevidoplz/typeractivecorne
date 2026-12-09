@@ -17,6 +17,17 @@
         };
     };
 
+    behaviors {
+        DeleteMetaTapDance: DeleteMetaTapDance {
+            compatible = "zmk,behavior-tap-dance";
+            label = "DELETEMETATAPDANCE";
+            #binding-cells = <0>;
+            bindings = <&kp DELETE>, <&kp LEFT_META>;
+
+            tapping-term-ms = <200>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -31,7 +42,7 @@
             bindings = <
 &kp ESC    &kp Q  &kp W  &kp E      &kp R      &kp T       &kp Y    &kp U     &kp I      &kp O    &kp P     &kp BSLH
 &mo 1      &kp A  &kp S  &kp D      &kp F      &kp G       &kp H    &kp J     &kp K      &kp L    &kp SEMI  &kp SQT
-&kp LSHFT  &kp Z  &kp X  &kp C      &kp V      &kp B       &kp N    &kp M     &kp COMMA  &kp DOT  &kp FSLH  &kp DEL
+&kp LSHFT  &kp Z  &kp X  &kp C      &kp V      &kp B       &kp N    &kp M     &kp COMMA  &kp DOT  &kp FSLH  &DeleteMetaTapDance
                          &kp LCTRL  &kp SPACE  &kp LALT    &kp RET  &kp BSPC  &kp LALT
             >;
         };
